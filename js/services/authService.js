@@ -33,3 +33,9 @@ export const login = ({ email, password }) => {
 };
 
 export const logout = () => removeData(CURRENT_USER_KEY);
+
+export const requireLogin = () => {
+  const user = getCurrentUser();
+  if (!user) location.href = `login.html?redirect=${encodeURIComponent(location.href)}`;
+  return user;
+};
