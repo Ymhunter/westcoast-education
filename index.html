@@ -8,12 +8,28 @@
     <script type="module" src="js/main.js"></script>
   </head>
   <body>
-    <header>
-      <h1>WestCoast Education</h1>
+    <header class="site-header">
+      <a href="index.html" class="logo">WestCoast Education</a>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html">Hem</a></li>
+          <li><a href="courses.html">Kurser</a></li>
+          <li><a href="login.html">Logga in</a></li>
+          <li><a href="admin.html">Admin</a></li>
+        </ul>
+      </nav>
     </header>
-    <main>
+    <main class="container">
+      <section class="hero">
+        <h1>Lär dig bygga framtidens webb</h1>
+        <p>Klassrum, distans eller både och. Hitta kursen som passar dig.</p>
+        <a href="courses.html" class="button">Se alla kurser</a>
+      </section>
       <h2>Populära kurser</h2>
-      <section id="course-list"></section>
+      <section id="course-list" class="course-grid"></section>
     </main>
+    <footer class="site-footer">
+      <p>© 2026 WestCoast Education</p>
+    </footer>
   </body>
 </html>
