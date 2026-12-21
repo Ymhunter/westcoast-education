@@ -150,3 +150,65 @@ a {
     padding: 3rem;
   }
 }
+.nav-list a[aria-current='page'] {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.course-card {
+  display: block;
+  text-decoration: none;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.course-card:hover,
+.course-card:focus-visible {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.12);
+}
+
+.course-details {
+  overflow: hidden;
+  max-width: 800px;
+  margin-inline: auto;
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  box-shadow: var(--shadow);
+}
+
+.course-details img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.course-details-body {
+  padding: 1.5rem;
+}
+
+.detail-list {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.5rem 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.detail-list dt {
+  font-weight: 600;
+  color: var(--color-muted);
+}
+
+.detail-list dd {
+  margin: 0;
+}
+
+.booking-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.button-primary {
+  background: var(--color-primary);
+  color: #fff;
+}
