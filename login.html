@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Logga in | WestCoast Education</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script type="module" src="js/pages/login.js"></script>
+    <script type="module" src="js/components/header.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="index.html" class="logo">WestCoast Education</a>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html">Hem</a></li>
+          <li><a href="courses.html">Kurser</a></li>
+          <li id="admin-link" hidden><a href="admin.html">Admin</a></li>
+          <li><a href="login.html" id="auth-link">Logga in</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main class="container">
+      <section class="form-card">
+        <h1>Logga in</h1>
+        <form id="login-form" class="form">
+          <label>
+            E-post
+            <input type="email" name="email" autocomplete="email" required />
+          </label>
+          <label>
+            Lösenord
+            <input type="password" name="password" autocomplete="current-password" required />
+          </label>
+          <p class="form-message" role="alert"></p>
+          <button type="submit" class="button button-primary">Logga in</button>
+        </form>
+        <p>Inget konto? <a href="register.html" id="register-link">Skapa konto</a></p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>© 2026 WestCoast Education</p>
+    </footer>
+  </body>
+</html>

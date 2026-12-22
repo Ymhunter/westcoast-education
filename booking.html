@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Boka kurs | WestCoast Education</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script type="module" src="js/pages/booking.js"></script>
+    <script type="module" src="js/components/header.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="index.html" class="logo">WestCoast Education</a>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html">Hem</a></li>
+          <li><a href="courses.html">Kurser</a></li>
+          <li id="admin-link" hidden><a href="admin.html">Admin</a></li>
+          <li><a href="login.html" id="auth-link">Logga in</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main class="container">
+      <section class="form-card">
+        <h1>Boka kurs</h1>
+        <div id="booking-summary" class="booking-summary"></div>
+        <form id="booking-form" class="form">
+          <label>
+            Kundnamn
+            <input type="text" name="customerName" autocomplete="name" required />
+          </label>
+          <label>
+            Faktureringsadress
+            <input type="text" name="billingAddress" autocomplete="street-address" required />
+          </label>
+          <label>
+            E-postadress
+            <input type="email" name="email" autocomplete="email" required />
+          </label>
+          <label>
+            Mobilnummer
+            <input type="tel" name="mobile" autocomplete="tel" pattern="[0-9+ \-]{7,15}" required />
+          </label>
+          <label>
+            Form
+            <select name="type" required></select>
+          </label>
+          <label>
+            Datum
+            <select name="date" required></select>
+          </label>
+          <p class="form-message" role="alert"></p>
+          <button type="submit" class="button button-primary">Bekräfta bokning</button>
+        </form>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>© 2026 WestCoast Education</p>
+    </footer>
+  </body>
+</html>

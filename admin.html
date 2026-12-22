@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin | WestCoast Education</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script type="module" src="js/pages/admin.js"></script>
+    <script type="module" src="js/components/header.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="index.html" class="logo">WestCoast Education</a>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html">Hem</a></li>
+          <li><a href="courses.html">Kurser</a></li>
+          <li id="admin-link" hidden><a href="admin.html">Admin</a></li>
+          <li><a href="login.html" id="auth-link">Logga in</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main class="container admin-layout">
+      <section class="form-card">
+        <h1>Lägg till kurs</h1>
+        <form id="course-form" class="form">
+          <label>
+            Kurstitel
+            <input type="text" name="title" required />
+          </label>
+          <label>
+            Kursnummer
+            <input type="text" name="courseNumber" placeholder="WE-401" required />
+          </label>
+          <label>
+            Antal dagar
+            <input type="number" name="days" min="1" required />
+          </label>
+          <label>
+            Kostnad (kr)
+            <input type="number" name="cost" min="0" step="100" required />
+          </label>
+          <label>
+            Datum
+            <input type="date" name="date" required />
+          </label>
+          <label>
+            Bild
+            <select name="image" required></select>
+          </label>
+          <fieldset class="checkbox-group">
+            <legend>Form</legend>
+            <label class="checkbox"><input type="checkbox" name="classroom" /> Klassrum</label>
+            <label class="checkbox"><input type="checkbox" name="distance" /> Distans</label>
+          </fieldset>
+          <label class="checkbox"><input type="checkbox" name="popular" /> Visa som populär</label>
+          <p class="form-message" role="alert"></p>
+          <button type="submit" class="button button-primary">Lägg till kurs</button>
+        </form>
+      </section>
+      <section class="admin-bookings">
+        <h2>Bokningar per kurs</h2>
+        <div id="booking-list"></div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>© 2026 WestCoast Education</p>
+    </footer>
+  </body>
+</html>

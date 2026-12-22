@@ -39,3 +39,9 @@ export const requireLogin = () => {
   if (!user) location.href = `login.html?redirect=${encodeURIComponent(location.href)}`;
   return user;
 };
+
+export const requireAdmin = () => {
+  const user = requireLogin();
+  if (user && user.role !== 'admin') location.href = 'index.html';
+  return user?.role === 'admin' ? user : null;
+};
